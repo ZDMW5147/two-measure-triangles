@@ -1,0 +1,54 @@
+name = "twoMeasure"
+version = "1.0.0"
+defaultTargets = ["MixBound"]
+moreLeanArgs = ["-j1", "-DElab.async=false", "-DwarningAsError=true"]
+
+[[require]]
+name = "weightedMissing"
+git = "https://github.com/ZDMW5147/weighted-missing-pairs.git"
+rev = "ded61d577c5a43492303aa4a4e542c11800e570d"
+
+[[lean_lib]]
+name = "MixTheory"
+
+[[lean_lib]]
+name = "MixGrams0"
+
+[[lean_lib]]
+name = "MixGrams1"
+
+[[lean_lib]]
+name = "MixGrams2"
+
+[[lean_lib]]
+name = "MixTables"
+
+[[lean_lib]]
+name = "MixSigns0"
+
+[[lean_lib]]
+name = "MixSigns1"
+
+[[lean_lib]]
+name = "MixSigns2"
+
+[[lean_lib]]
+name = "MixRoster"
+
+[[lean_lib]]
+name = "MixCases0"
+
+[[lean_lib]]
+name = "MixCases1"
+
+[[lean_lib]]
+name = "MixCases2"
+
+[[lean_lib]]
+name = "MixBound"
+
+[[lean_lib]]
+name = "CycleMatching"
+
+[[lean_lib]]
+name = "CycleCapacity"
